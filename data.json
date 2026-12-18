@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-18T14:43:28+05:30",
+ "updated_at": "2026-12-18T21:24:21+05:30",
  "next_update": "Every 30 min on weekdays (prices); news ~08:45 and ~13:45 IST",
  "fx": {
   "usd_inr": 92.35,
-  "asof": "18 Dec 2026, 2:43 PM IST",
+  "asof": "18 Dec 2026, 9:24 PM IST",
   "status": "verified",
   "sources": [
    {
@@ -18,18 +18,18 @@
  },
  "gold": {
   "intl": {
-   "usd_oz": 3655.87,
-   "change_pct": -0.52,
-   "asof": "18 Dec 2026, 2:43 PM IST",
+   "usd_oz": 3633.03,
+   "change_pct": -1.14,
+   "asof": "18 Dec 2026, 9:24 PM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote ($3,657.34)",
+     "name": "Swissquote ($3,632.75)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco ($3,654.40)",
+     "name": "Kitco ($3,633.30)",
      "url": "https://www.kitco.com"
     }
    ]
@@ -83,18 +83,18 @@
  },
  "silver": {
   "intl": {
-   "usd_oz": 42.505,
-   "change_pct": -1.44,
-   "asof": "18 Dec 2026, 2:43 PM IST",
+   "usd_oz": 42.309,
+   "change_pct": -1.89,
+   "asof": "18 Dec 2026, 9:24 PM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote (42.564)",
+     "name": "Swissquote (42.334)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco (42.445)",
+     "name": "Kitco (42.285)",
      "url": "https://www.kitco.com"
     }
    ]
@@ -132,7 +132,7 @@
   }
  },
  "india_outlook": {
-  "text": "Since the last IBJA fix (17 Dec 2026, PM), gold has moved -0.45% in rupee terms and silver -1.48%. If that holds, the next IBJA 24K would be near ₹12,499/g.",
+  "text": "Since the last IBJA fix (17 Dec 2026, PM), gold has moved -1.07% in rupee terms and silver -1.93%. If that holds, the next IBJA 24K would be near ₹12,421/g.",
   "basis": "Arithmetic from the live figures above; not a forecast from any source."
  },
  "drivers": [
@@ -572,38 +572,38 @@
  },
  "india_estimate": {
   "for_date": "21 Dec 2026 (IBJA AM, ~12:30 pm)",
-  "gold_999_10g": 124987,
-  "gold_916_10g": 114488,
-  "gold_750_10g": 93740,
-  "silver_999_kg": 147064,
+  "gold_999_10g": 124206,
+  "gold_916_10g": 113772,
+  "gold_750_10g": 93154,
+  "silver_999_kg": 146388,
   "margin_pct": {
-   "gold": 3.9,
-   "silver": 6.7
+   "gold": 3.7,
+   "silver": 6.4
   },
   "status": "estimate",
-  "basis": "17 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,679.79 → $3,655.87; silver $43.23 → $42.50; USD-INR 92.16 → 92.35. Updated automatically at 18 Dec 2026, 2:43 PM IST.",
+  "basis": "17 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,679.79 → $3,633.03; silver $43.23 → $42.31; USD-INR 92.16 → 92.35. Updated automatically at 18 Dec 2026, 9:24 PM IST.",
   "am": {
    "for": "21 Dec 2026",
    "label": "Midday · IBJA AM ~12:30 pm · 21 Dec",
-   "gold_999_10g": 124987,
-   "gold_916_10g": 114488,
-   "gold_750_10g": 93740,
-   "silver_999_kg": 147064,
+   "gold_999_10g": 124206,
+   "gold_916_10g": 113772,
+   "gold_750_10g": 93154,
+   "silver_999_kg": 146388,
    "margin_pct": {
-    "gold": 3.9,
-    "silver": 6.7
+    "gold": 3.7,
+    "silver": 6.4
    }
   },
   "pm": {
    "for": "21 Dec 2026",
    "label": "Evening · IBJA PM ~5 pm · 21 Dec",
-   "gold_999_10g": 124987,
-   "gold_916_10g": 114488,
-   "gold_750_10g": 93740,
-   "silver_999_kg": 147064,
+   "gold_999_10g": 124206,
+   "gold_916_10g": 113772,
+   "gold_750_10g": 93154,
+   "silver_999_kg": 146388,
    "margin_pct": {
-    "gold": 4.1,
-    "silver": 6.9
+    "gold": 3.9,
+    "silver": 6.6
    }
   },
   "pm_note": "Best guess for later today is the current price; the margin is wider because there are more hours for the price to move."
@@ -934,6 +934,12 @@
    "t": "2026-12-18T14:43+05:30",
    "gold": 3655.87,
    "silver": 42.505,
+   "fx": 92.345
+  },
+  {
+   "t": "2026-12-18T21:24+05:30",
+   "gold": 3633.03,
+   "silver": 42.309,
    "fx": 92.345
   }
  ]
