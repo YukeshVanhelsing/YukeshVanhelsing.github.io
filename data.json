@@ -1,31 +1,35 @@
 {
- "updated_at": "2026-12-21T15:40:40+05:30",
+ "updated_at": "2026-12-22T01:23:51+05:30",
  "next_update": "Every 30 min on weekdays (prices); news ~08:45 and ~13:45 IST",
  "fx": {
-  "usd_inr": 92.59,
-  "asof": "21 Dec 2026, 3:40 PM IST",
-  "status": "single source",
+  "usd_inr": 92.48,
+  "asof": "22 Dec 2026, 1:23 AM IST",
+  "status": "verified",
   "sources": [
    {
     "name": "ExchangeRate-API (92.585)",
     "url": "https://www.exchangerate-api.com"
+   },
+   {
+    "name": "Frankfurter (ECB reference) (92.380)",
+    "url": "https://www.frankfurter.app"
    }
   ]
  },
  "gold": {
   "intl": {
-   "usd_oz": 3645.89,
-   "change_pct": 0.35,
-   "asof": "21 Dec 2026, 3:40 PM IST",
+   "usd_oz": 3619.34,
+   "change_pct": -0.73,
+   "asof": "22 Dec 2026, 1:23 AM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote ($3,646.39)",
+     "name": "Swissquote ($3,619.68)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco ($3,645.40)",
+     "name": "Kitco ($3,619.00)",
      "url": "https://www.kitco.com"
     }
    ]
@@ -79,18 +83,18 @@
  },
  "silver": {
   "intl": {
-   "usd_oz": 42.685,
-   "change_pct": 0.89,
-   "asof": "21 Dec 2026, 3:40 PM IST",
+   "usd_oz": 42.057,
+   "change_pct": -1.47,
+   "asof": "22 Dec 2026, 1:23 AM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote (42.721)",
+     "name": "Swissquote (42.089)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco (42.650)",
+     "name": "Kitco (42.025)",
      "url": "https://www.kitco.com"
     }
    ]
@@ -128,7 +132,7 @@
   }
  },
  "india_outlook": {
-  "text": "Since the last IBJA fix (18 Dec 2026, PM), gold has moved -0.01% in rupee terms and silver +0.69%. If that holds, the next IBJA 24K would be near ₹12,496/g.",
+  "text": "Since the last IBJA fix (18 Dec 2026, PM), gold has moved -0.85% in rupee terms and silver -0.91%. If that holds, the next IBJA 24K would be near ₹12,391/g.",
   "basis": "Arithmetic from the live figures above; not a forecast from any source."
  },
  "drivers": [
@@ -578,39 +582,39 @@
   "note": "General guidance based on the verified data in this app. This is not personal financial advice: consider your own needs or speak to a SEBI-registered adviser before large purchases."
  },
  "india_estimate": {
-  "for_date": "22 Dec 2026 (IBJA AM, ~12:30 pm)",
-  "gold_999_10g": 124957,
-  "gold_916_10g": 114460,
-  "gold_750_10g": 93718,
-  "silver_999_kg": 148340,
+  "for_date": "23 Dec 2026 (IBJA AM, ~12:30 pm)",
+  "gold_999_10g": 123910,
+  "gold_916_10g": 113501,
+  "gold_750_10g": 92933,
+  "silver_999_kg": 145995,
   "margin_pct": {
-   "gold": 2.2,
-   "silver": 3.7
+   "gold": 2.8,
+   "silver": 4.7
   },
   "status": "estimate",
-  "basis": "18 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,655.87 → $3,645.89; silver $42.51 → $42.69; USD-INR 92.34 → 92.59. Updated automatically at 21 Dec 2026, 3:40 PM IST.",
+  "basis": "18 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,655.87 → $3,619.34; silver $42.51 → $42.06; USD-INR 92.34 → 92.48. Updated automatically at 22 Dec 2026, 1:23 AM IST.",
   "am": {
-   "for": "22 Dec 2026",
-   "label": "Midday · IBJA AM ~12:30 pm · 22 Dec",
-   "gold_999_10g": 124957,
-   "gold_916_10g": 114460,
-   "gold_750_10g": 93718,
-   "silver_999_kg": 148340,
+   "for": "23 Dec 2026",
+   "label": "Midday · IBJA AM ~12:30 pm · 23 Dec",
+   "gold_999_10g": 123910,
+   "gold_916_10g": 113501,
+   "gold_750_10g": 92933,
+   "silver_999_kg": 145995,
    "margin_pct": {
-    "gold": 2.2,
-    "silver": 3.7
+    "gold": 2.8,
+    "silver": 4.7
    }
   },
   "pm": {
-   "for": "22 Dec 2026",
-   "label": "Evening · IBJA PM ~5 pm · 22 Dec",
-   "gold_999_10g": 124957,
-   "gold_916_10g": 114460,
-   "gold_750_10g": 93718,
-   "silver_999_kg": 148340,
+   "for": "23 Dec 2026",
+   "label": "Evening · IBJA PM ~5 pm · 23 Dec",
+   "gold_999_10g": 123910,
+   "gold_916_10g": 113501,
+   "gold_750_10g": 92933,
+   "silver_999_kg": 145995,
    "margin_pct": {
-    "gold": 2.4,
-    "silver": 4.0
+    "gold": 3.0,
+    "silver": 5.0
    }
   },
   "pm_note": "Best guess for later today is the current price; the margin is wider because there are more hours for the price to move."
@@ -954,6 +958,12 @@
    "gold": 3645.89,
    "silver": 42.685,
    "fx": 92.585
+  },
+  {
+   "t": "2026-12-22T01:23+05:30",
+   "gold": 3619.34,
+   "silver": 42.057,
+   "fx": 92.483
   }
  ]
 }
