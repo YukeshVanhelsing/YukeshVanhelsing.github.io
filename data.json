@@ -1,67 +1,63 @@
 {
- "updated_at": "2026-12-18T21:24:21+05:30",
+ "updated_at": "2026-12-21T15:40:40+05:30",
  "next_update": "Every 30 min on weekdays (prices); news ~08:45 and ~13:45 IST",
  "fx": {
-  "usd_inr": 92.35,
-  "asof": "18 Dec 2026, 9:24 PM IST",
-  "status": "verified",
+  "usd_inr": 92.59,
+  "asof": "21 Dec 2026, 3:40 PM IST",
+  "status": "single source",
   "sources": [
    {
-    "name": "ExchangeRate-API (92.390)",
+    "name": "ExchangeRate-API (92.585)",
     "url": "https://www.exchangerate-api.com"
-   },
-   {
-    "name": "Frankfurter (ECB reference) (92.300)",
-    "url": "https://www.frankfurter.app"
    }
   ]
  },
  "gold": {
   "intl": {
-   "usd_oz": 3633.03,
-   "change_pct": -1.14,
-   "asof": "18 Dec 2026, 9:24 PM IST",
+   "usd_oz": 3645.89,
+   "change_pct": 0.35,
+   "asof": "21 Dec 2026, 3:40 PM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote ($3,632.75)",
+     "name": "Swissquote ($3,646.39)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco ($3,633.30)",
+     "name": "Kitco ($3,645.40)",
      "url": "https://www.kitco.com"
     }
    ]
   },
   "india": {
-   "p999_10g": 125548,
-   "p916_10g": 115002,
+   "p999_10g": 124974,
+   "p916_10g": 114476,
    "session": "IBJA PM",
-   "date": "17 Dec 2026",
-   "prev_999_10g": 125494,
-   "change_pct": 0.04,
-   "pm_999_10g": 125548,
-   "pm_916_10g": 115002,
+   "date": "18 Dec 2026",
+   "prev_999_10g": 125615,
+   "change_pct": -0.51,
+   "pm_999_10g": 124974,
+   "pm_916_10g": 114476,
    "status": "verified",
-   "note": "From IBJA's official website (ibjarates.com), 17 Dec 2026 PM: 999 ₹125,548 · 916 ₹115,002 · 750 ₹94,161 per 10 g, without 3% GST and making charges. Read automatically.",
+   "note": "From IBJA's official website (ibjarates.com), 18 Dec 2026 PM: 999 ₹124,974 · 916 ₹114,476 · 750 ₹93,731 per 10 g, without 3% GST and making charges. Read automatically.",
    "sources": [
     {
      "name": "IBJA official website",
      "url": "https://www.ibjarates.com/"
     }
    ],
-   "p750_10g": 94161,
+   "p750_10g": 93731,
    "pm_750_10g": 97148,
    "prev_916_10g": 120459,
    "prev_750_10g": 98629,
-   "spot_at_fix_usd": 3679.79,
-   "fx_at_fix": 92.157,
+   "spot_at_fix_usd": 3655.87,
+   "fx_at_fix": 92.345,
    "am_999_10g": 125123,
    "am_916_10g": 114613,
    "am_750_10g": 93842,
-   "pm_spot_at_fix_usd": 3679.79,
-   "pm_fx_at_fix": 92.157,
+   "pm_spot_at_fix_usd": 3655.87,
+   "pm_fx_at_fix": 92.345,
    "today_note": "IBJA has not published today's rates (holiday or delay)."
   },
   "vol": {
@@ -83,40 +79,40 @@
  },
  "silver": {
   "intl": {
-   "usd_oz": 42.309,
-   "change_pct": -1.89,
-   "asof": "18 Dec 2026, 9:24 PM IST",
+   "usd_oz": 42.685,
+   "change_pct": 0.89,
+   "asof": "21 Dec 2026, 3:40 PM IST",
    "status": "verified",
    "note": "Live spot from two independent feeds, checked automatically every 30 minutes on weekdays.",
    "sources": [
     {
-     "name": "Swissquote (42.334)",
+     "name": "Swissquote (42.721)",
      "url": "https://www.swissquote.com"
     },
     {
-     "name": "Kitco (42.285)",
+     "name": "Kitco (42.650)",
      "url": "https://www.kitco.com"
     }
    ]
   },
   "india": {
-   "p999_kg": 149272,
+   "p999_kg": 147330,
    "session": "IBJA PM",
-   "date": "17 Dec 2026",
-   "prev_999_kg": 148890,
-   "change_pct": 0.26,
-   "pm_999_kg": 149272,
+   "date": "18 Dec 2026",
+   "prev_999_kg": 148065,
+   "change_pct": -0.5,
+   "pm_999_kg": 147330,
    "status": "verified",
-   "note": "IBJA official website, 17 Dec 2026 PM: ₹149,272/kg (without GST). Read automatically.",
+   "note": "IBJA official website, 18 Dec 2026 PM: ₹147,330/kg (without GST). Read automatically.",
    "sources": [
     {
      "name": "IBJA official website",
      "url": "https://www.ibjarates.com/"
     }
    ],
-   "spot_at_fix_usd": 43.231,
+   "spot_at_fix_usd": 42.505,
    "am_999_kg": 152941,
-   "pm_spot_at_fix_usd": 43.231
+   "pm_spot_at_fix_usd": 42.505
   },
   "vol": {
    "value": 39.13,
@@ -132,7 +128,7 @@
   }
  },
  "india_outlook": {
-  "text": "Since the last IBJA fix (17 Dec 2026, PM), gold has moved -1.07% in rupee terms and silver -1.93%. If that holds, the next IBJA 24K would be near ₹12,421/g.",
+  "text": "Since the last IBJA fix (18 Dec 2026, PM), gold has moved -0.01% in rupee terms and silver +0.69%. If that holds, the next IBJA 24K would be near ₹12,496/g.",
   "basis": "Arithmetic from the live figures above; not a forecast from any source."
  },
  "drivers": [
@@ -505,6 +501,17 @@
    "silver_999_kg": 148890,
    "usd_inr": 92.157,
    "src": "IBJA official AM (auto); spot feeds"
+  },
+  {
+   "date": "2026-12-18",
+   "gold_usd": 3655.87,
+   "silver_usd": 42.505,
+   "gold_999_10g": 125615,
+   "gold_916_10g": 115063,
+   "gold_750_10g": 94211,
+   "silver_999_kg": 148065,
+   "usd_inr": 92.345,
+   "src": "IBJA official AM (auto); spot feeds"
   }
  ],
  "history_note": "Monthly series: average international gold price (USD/oz) and USD-INR from datasets/gold-prices and datasets/exchange-rates (GitHub), Jan 1990 – Oct 2026. Daily rows: verified figures collected by this app's refreshes.",
@@ -571,39 +578,39 @@
   "note": "General guidance based on the verified data in this app. This is not personal financial advice: consider your own needs or speak to a SEBI-registered adviser before large purchases."
  },
  "india_estimate": {
-  "for_date": "21 Dec 2026 (IBJA AM, ~12:30 pm)",
-  "gold_999_10g": 124206,
-  "gold_916_10g": 113772,
-  "gold_750_10g": 93154,
-  "silver_999_kg": 146388,
+  "for_date": "22 Dec 2026 (IBJA AM, ~12:30 pm)",
+  "gold_999_10g": 124957,
+  "gold_916_10g": 114460,
+  "gold_750_10g": 93718,
+  "silver_999_kg": 148340,
   "margin_pct": {
-   "gold": 3.7,
-   "silver": 6.4
+   "gold": 2.2,
+   "silver": 3.7
   },
   "status": "estimate",
-  "basis": "17 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,679.79 → $3,633.03; silver $43.23 → $42.31; USD-INR 92.16 → 92.35. Updated automatically at 18 Dec 2026, 9:24 PM IST.",
+  "basis": "18 Dec 2026 IBJA PM × (spot now ÷ spot at that fix) × (USD-INR now ÷ then). Gold $3,655.87 → $3,645.89; silver $42.51 → $42.69; USD-INR 92.34 → 92.59. Updated automatically at 21 Dec 2026, 3:40 PM IST.",
   "am": {
-   "for": "21 Dec 2026",
-   "label": "Midday · IBJA AM ~12:30 pm · 21 Dec",
-   "gold_999_10g": 124206,
-   "gold_916_10g": 113772,
-   "gold_750_10g": 93154,
-   "silver_999_kg": 146388,
+   "for": "22 Dec 2026",
+   "label": "Midday · IBJA AM ~12:30 pm · 22 Dec",
+   "gold_999_10g": 124957,
+   "gold_916_10g": 114460,
+   "gold_750_10g": 93718,
+   "silver_999_kg": 148340,
    "margin_pct": {
-    "gold": 3.7,
-    "silver": 6.4
+    "gold": 2.2,
+    "silver": 3.7
    }
   },
   "pm": {
-   "for": "21 Dec 2026",
-   "label": "Evening · IBJA PM ~5 pm · 21 Dec",
-   "gold_999_10g": 124206,
-   "gold_916_10g": 113772,
-   "gold_750_10g": 93154,
-   "silver_999_kg": 146388,
+   "for": "22 Dec 2026",
+   "label": "Evening · IBJA PM ~5 pm · 22 Dec",
+   "gold_999_10g": 124957,
+   "gold_916_10g": 114460,
+   "gold_750_10g": 93718,
+   "silver_999_kg": 148340,
    "margin_pct": {
-    "gold": 3.9,
-    "silver": 6.6
+    "gold": 2.4,
+    "silver": 4.0
    }
   },
   "pm_note": "Best guess for later today is the current price; the margin is wider because there are more hours for the price to move."
@@ -941,6 +948,12 @@
    "gold": 3633.03,
    "silver": 42.309,
    "fx": 92.345
+  },
+  {
+   "t": "2026-12-21T15:40+05:30",
+   "gold": 3645.89,
+   "silver": 42.685,
+   "fx": 92.585
   }
  ]
 }
